@@ -12,7 +12,7 @@ source:
   sha256: 5175a9d8b78eccb1abb2faa568704aa63683a100ebc979d1f3488469cdd397a9
 
 build:
-  number: 0
+  number: 1
   skip: match(python, '<3.12')
   script: ${{ PYTHON }} -m pip install . -vv
 
